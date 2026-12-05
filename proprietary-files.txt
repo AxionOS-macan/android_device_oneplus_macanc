@@ -1840,13 +1840,45 @@ odm/firmware/ufs/XBSTOR-XBUSC1B2AA9TF3.bin
 odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh
 odm/firmware/ufs/ufs_version_config.xml
 
-# Vibrator - from OnePlus 12 CPH2573_11_F.43
-odm/etc/aac_richtap.config|f3e17a5e333ef10af8be3dc0f1ddb889e133c05d
+# Vibrator
+odm/etc/lra_model_0.conf
+odm/etc/wave_lib/F0/WAVE_MMAP.txt
+odm/etc/wave_lib/F0/wave_he_short_f0_162_0.bin
+odm/etc/wave_lib/F0/wave_he_short_f0_162_1.bin
+odm/etc/wave_lib/F0/wave_he_short_f0_162_2.bin
+odm/etc/wave_lib/F0/wave_he_short_f0_162_3.bin
+odm/etc/wave_lib/F0/wave_he_short_f0_162_4.bin
+odm/etc/wave_lib/F1/WAVE_MMAP.txt
+odm/etc/wave_lib/F1/wave_he_short_f0_166_0.bin
+odm/etc/wave_lib/F1/wave_he_short_f0_166_1.bin
+odm/etc/wave_lib/F1/wave_he_short_f0_166_2.bin
+odm/etc/wave_lib/F1/wave_he_short_f0_166_3.bin
+odm/etc/wave_lib/F1/wave_he_short_f0_166_4.bin
+odm/etc/wave_lib/F2/WAVE_MMAP.txt
+odm/etc/wave_lib/F2/wave_he_short_f0_170_0.bin
+odm/etc/wave_lib/F2/wave_he_short_f0_170_1.bin
+odm/etc/wave_lib/F2/wave_he_short_f0_170_2.bin
+odm/etc/wave_lib/F2/wave_he_short_f0_170_3.bin
+odm/etc/wave_lib/F2/wave_he_short_f0_170_4.bin
+odm/etc/wave_lib/F3/WAVE_MMAP.txt
+odm/etc/wave_lib/F3/wave_he_short_f0_174_0.bin
+odm/etc/wave_lib/F3/wave_he_short_f0_174_1.bin
+odm/etc/wave_lib/F3/wave_he_short_f0_174_2.bin
+odm/etc/wave_lib/F3/wave_he_short_f0_174_3.bin
+odm/etc/wave_lib/F3/wave_he_short_f0_174_4.bin
+odm/etc/wave_lib/F4/WAVE_MMAP.txt
+odm/etc/wave_lib/F4/wave_he_short_f0_178_0.bin
+odm/etc/wave_lib/F4/wave_he_short_f0_178_1.bin
+odm/etc/wave_lib/F4/wave_he_short_f0_178_2.bin
+odm/etc/wave_lib/F4/wave_he_short_f0_178_3.bin
+odm/etc/wave_lib/F4/wave_he_short_f0_178_4.bin
+odm/etc/wave_lib/F_MMAP.txt
 odm/lib64/libaacvibrator.so:vendor/lib64/libaacvibrator.so
+odm/lib64/libsivibrator.so:vendor/lib64/libsivibrator.so
 
 # Vibrator firmware
-odm/firmware/aw8697_haptic_170.bin:vendor/firmware/aw8697_haptic_170.bin
-odm/firmware/aw8697_haptic_170_soft.bin:vendor/firmware/aw8697_haptic_170_soft.bin
+odm/firmware/aw8697_haptic_170.bin
+odm/firmware/aw8697_haptic_170_soft.bin
 
 # VPU firmware
 vendor/firmware/vpu33_4v.mbn
