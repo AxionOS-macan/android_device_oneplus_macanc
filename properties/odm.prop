@@ -1,6 +1,10 @@
 # Radio
 ro.vendor.oplus.regionmark=CN
 
+# Market name
+ro.vendor.oplus.market.enname=OnePlus Ace 6T
+ro.vendor.oplus.market.name=OnePlus Ace 6T
+
 # Sensors
 ro.vendor.oplus.sensor.brl_receive=true
 ro.vendor.oplus.sensor.high_pwm_rgb=true
